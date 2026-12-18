@@ -1,0 +1,3 @@
+[submodule "hospital-san-gabriel"]
+	path = hospital-san-gabriel
+	url = https://github.com/Gonzo2689/hospital-san-gabriel.git
